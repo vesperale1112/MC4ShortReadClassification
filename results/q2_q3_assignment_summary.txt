@@ -1,0 +1,7 @@
+model_kind	single
+model_spec	18
+test_accuracy	0.999800
+total_reads	1876
+assigned_reads	1876
+unassigned_reads	0
+assignment_criteria	forced assignment to the genome with the highest normalized log-likelihood; only reads without any valid k-mer are unassigned

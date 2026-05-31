@@ -1,0 +1,2 @@
+k	reads	repeats	training_cpu_mean_seconds	training_gpu_mean_seconds	training_speedup	training_table_sample_max_abs_diff	cpu_mean_seconds	gpu_mean_seconds	speedup	prediction_mismatches	gpu
+18	20000	3	3.237318	0.139775	23.161	0	0.475665	0.026904	17.680	0	NVIDIA GeForce RTX 4070 Laptop GPU

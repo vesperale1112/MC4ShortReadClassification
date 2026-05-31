@@ -1,0 +1,14 @@
+gpu	NVIDIA GeForce RTX 4070 Laptop GPU
+k	18
+reads	20000
+repeats	3
+training_cpu_mean_seconds	3.237318
+training_gpu_mean_seconds	0.139775
+training_speedup	23.161
+training_table_sample_max_abs_diff	0
+scoring_cpu_mean_seconds	0.475665
+scoring_gpu_mean_seconds	0.026904
+scoring_speedup	17.680
+prediction_mismatches	0
+training_timing_scope	query log-probability table construction from encoded genome/read k-mers; sequence encoding and CPU-GPU transfer are excluded
+scoring_timing_scope	classification scoring only; model training and read encoding are excluded
